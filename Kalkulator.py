@@ -1,23 +1,29 @@
-tall1 = input("Skriv inn første tall")
-operator = input("+, -, *, /, **")
-tall2 = input("Skirv inn andre tall")
+svar = "ja"
+while svar == ("ja"):
 
-if operator == "+":
-    resultat = int(tall1) + int(tall2)
-    print(resultat)
+    tall1 = float(input("Skriv inn første tall"))
+    operator = input("+, -, *, /, **, %")
+    tall2 = float(input("Skirv inn andre tall"))
 
-if operator == "-":
-    resultat = int(tall1) - int(tall2)
-    print(resultat)
+    if operator == "+":
+        print(tall1 + tall2)
 
-if operator == "*":
-    resultat = int(tall1) * int(tall2)
-    print(resultat)
+    elif operator == "-": 
+        print(tall1 - tall2)
 
-if operator == "/":
-    resultat = int(tall1) / int(tall2)
-    print(resultat)
+    elif operator == "*":
+         print(tall1 * tall2)
 
-if operator == "**":
-    resultat = int(tall1) ** int(tall2)
-    print(resultat)
+    elif operator == "/":
+        print(tall1 / tall2)
+
+    elif operator == "**":
+        print(tall1 ** tall2)
+
+    elif operator == "%":
+        print(tall1*tall2/100)
+
+    svar = input("Vil du fortsette? (ja/nei): ").lower()
+
+print("Programmet er avsluttet!")
+
